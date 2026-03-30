@@ -1,0 +1,61 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.100.1"
+    },
+    "library_management": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "0088280124374e3a50d73c8edbc71c069f116aff",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    },
+    "issue_tracking": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "8aab8b4370433c9dafc5e647a72764566d808d17",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
+    },
+    "rentals": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "5edc6d4617870d91d21fe81adf21fa0f8ccb9e4e",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "0.0.1"
+    },
+    "airplane_mode": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "0b4709b8319a25ee0b606defcd5aa1660e58f240",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "0.0.1"
+    },
+    "campusflow": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "d4a8dc003d64dbd04eb9c4e4bde6c56543f3017a",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 6,
+        "version": "0.0.1"
+    }
+}

@@ -1,0 +1,5 @@
+2026-03-18 16:55:09,241 INFO ipython === bench console session ===
+2026-03-18 16:55:09,257 INFO ipython frappe.db.get_value("Driver", "DR-001", "first_name")
+2026-03-18 16:55:09,258 INFO ipython === session end ===
+2026-03-19 11:00:40,172 INFO ipython === bench console session ===
+2026-03-19 11:00:40,174 INFO ipython === session end ===

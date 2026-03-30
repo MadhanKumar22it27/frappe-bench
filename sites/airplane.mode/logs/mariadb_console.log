@@ -1,0 +1,9 @@
+_HiStOrY_V2_
+UPDATE\040`tabAirplane\040Ticket\040Add-on`
+SET\040
+\040\040\040\040parent\040=\040'TICKET-0001',
+\040\040\040\040parenttype\040=\040'Airplane\040Ticket',
+\040\040\040\040parentfield\040=\040'addons'
+WHERE\040name\040=\040'In-Flight\040Meal';
+UPDATE\040`tabAirplane\040Ticket\040Add-on`\040SET\040\040\040\040\040\040parent\040=\040'TICKET-0001',\040\040\040\040\040parenttype\040=\040'Airplane\040Ticket',\040\040\040\040\040parentfield\040=\040'addons'\040WHERE\040name\040=\040'In-Flight\040Meal';
+UPDATE\040`tabAirplane\040Ticket\040Add-on\040Type`\040SET\040\040\040\040\040\040parent\040=\040'TICKET-0001',\040\040\040\040\040parenttype\040=\040'Airplane\040Ticket',\040\040\040\040\040parentfield\040=\040'addons'\040WHERE\040name\040=\040'In-Flight\040Meal';

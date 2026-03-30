@@ -1,0 +1,4 @@
+2026-03-20 15:58:51,767 INFO ipython === bench console session ===
+2026-03-20 15:58:51,769 INFO ipython import airplane_mode
+dir(airplane_mode)
+2026-03-20 15:58:51,770 INFO ipython === session end ===

@@ -1,0 +1,282 @@
+2026-03-03 12:50:22,205 INFO ipython === bench console session ===
+2026-03-03 12:50:22,205 INFO ipython === session end ===
+2026-03-03 13:01:25,908 INFO ipython === bench console session ===
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_list("Issue", filters={"status": "Open"}, fields=["name", "priority"])
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_all()
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_all("Issue")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_all("Issue", pluck="name")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_single_value("System Settings", "timezone")
+2026-03-03 13:01:25,908 INFO ipython meta = frappe.get_meta("System Settings")
+[field.fieldname for field in meta.fields]
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_value("Issue", "ISS-2026-00005", "status")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_value("Issue", name, "status")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_value("Issue", "name", "status")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.get_value("Issue", "name", "status")
+2026-03-03 13:01:25,908 INFO ipython frappe.db.exists("Issue", name)
+2026-03-03 13:01:25,908 INFO ipython frappe.db.exists("Issue")
+2026-03-03 13:01:25,909 INFO ipython frappe.db.exists("Issue", "ISS-2026-00005")
+2026-03-03 13:01:25,909 INFO ipython frappe.db.exists("Issue", "ISS-2026-00003")
+2026-03-03 13:01:25,909 INFO ipython frappe.db.count("Issue", {"status": "Open"})
+2026-03-03 13:01:25,909 INFO ipython frappe.db.count("Issue", {"status": "Closed"})
+2026-03-03 13:01:25,909 INFO ipython frappe.db.count("Issue", {"status": "In Progress"})
+2026-03-03 13:01:25,909 INFO ipython frappe.db.set_value("Issue", "ISS-2026-00015", "status", "Closed" )
+2026-03-03 13:01:25,909 INFO ipython doc = frappe.db.set_value("Issue", "ISS-2026-00015", "status", "Closed" )
+2026-03-03 13:01:25,909 INFO ipython doc.save()
+2026-03-03 13:01:25,909 INFO ipython doc.save()
+2026-03-03 13:01:25,909 INFO ipython frappe.db.set_value("Issue", "ISS-2026-00015", "status", "Closed" )
+2026-03-03 13:01:25,909 INFO ipython frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython frappe.db.delete("Issue", {"status": "Closed"})
+2026-03-03 13:01:25,909 INFO ipython frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython frappe.db.delete("Issue")
+2026-03-03 13:01:25,909 INFO ipython frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython doc = frappe.new_doc("Issue")
+doc.issue_title = "Recovered Issue"
+doc.status = "Open"
+doc.insert()
+frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython doc = frappe.new_doc("Issue")
+doc.issue_title = "Recovered Issue"
+doc.description = "wiufwnfe"
+doc.reported_by = "Guest"
+doc.status = "Open"
+doc.insert()
+frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython doc = frappe.new_doc("Issue")
+doc.issue_title = "Recovered Issue"
+doc.description = "wiufwnfe"
+doc.reported_by = "Guest"
+doc.status = "Open"
+doc.insert()
+frappe.db.commit()
+2026-03-03 13:01:25,909 INFO ipython import json
+
+deleted = frappe.db.get_list(
+    "Deleted Document",
+    filters={"deleted_doctype": "Issue"},
+    fields=["name", "data"]
+)
+
+for d in deleted:
+    doc_dict = json.loads(d["data"])
+    doc = frappe.get_doc(doc_dict)
+    doc.insert(ignore_permissions=True)
+    
+2026-03-03 13:01:25,910 INFO ipython import json
+
+deleted = frappe.db.get_list(
+    "Deleted Document",
+    filters={"deleted_doctype": "Issue"},
+    fields=["name", "data"]
+)
+
+for d in deleted:
+    doc_dict = json.loads(d["data"])
+    doc = frappe.get_doc(doc_dict)
+    doc.insert(ignore_permissions=True)
+    
+2026-03-03 13:01:25,910 INFO ipython === session end ===
+2026-03-03 13:09:54,246 INFO ipython === bench console session ===
+2026-03-03 13:09:54,246 INFO ipython frappe.get_all("Deleted Document")
+2026-03-03 13:09:54,246 INFO ipython frappe.get_all("Deleted Document", fields=["*"])
+2026-03-03 13:09:54,246 INFO ipython import json
+
+deleted = frappe.db.get_list(
+    "Deleted Document",
+    filters={"deleted_doctype": "Issue"},
+    fields=["name", "data"]
+)
+2026-03-03 13:09:54,246 INFO ipython deleted
+2026-03-03 13:09:54,246 INFO ipython deleted[0]
+2026-03-03 13:09:54,246 INFO ipython import json
+2026-03-03 13:09:54,246 INFO ipython deleted = json.loads(deleted[0])
+2026-03-03 13:09:54,246 INFO ipython deleted[0]
+2026-03-03 13:09:54,247 INFO ipython deleted_1 = json.loads(deleted[0]["data"])
+2026-03-03 13:09:54,247 INFO ipython deleted_1
+2026-03-03 13:09:54,247 INFO ipython del deleted_1["name"]
+2026-03-03 13:09:54,247 INFO ipython frappe.get_doc(deleted_1).insert()
+2026-03-03 13:09:54,247 INFO ipython import json
+
+deleted = frappe.db.get_list(
+    "Deleted Document",
+    filters={"deleted_doctype": "Issue"},
+    fields=["name", "data"]
+)
+2026-03-03 13:09:54,247 INFO ipython deleted
+2026-03-03 13:09:54,247 INFO ipython for d in deleted:
+    doc_dict = json.loads(d["data"])
+    frappe.get_doc(doc_dict).insert()
+    
+2026-03-03 13:09:54,247 INFO ipython === session end ===
+2026-03-03 13:13:12,173 INFO ipython === bench console session ===
+2026-03-03 13:13:12,173 INFO ipython import json
+
+deleted = frappe.db.get_list(
+    "Deleted Document",
+    filters={"deleted_doctype": "Issue"},
+    fields=["name", "data"]
+)
+2026-03-03 13:13:12,173 INFO ipython for d in deleted:
+    doc_dict = json.loads(d["data"])
+    frappe.get_doc(doc_dict).insert()
+    
+2026-03-03 13:13:12,173 INFO ipython frappe.get_last_doc("Issue")
+2026-03-03 13:13:12,174 INFO ipython === session end ===
+2026-03-04 13:44:17,767 INFO ipython === bench console session ===
+2026-03-04 13:44:17,769 INFO ipython === session end ===
+2026-03-10 11:17:17,873 INFO ipython === bench console session ===
+2026-03-10 11:17:17,875 INFO ipython frappe.get_hooks("test_string")
+2026-03-10 11:17:17,875 INFO ipython === session end ===
+2026-03-10 12:37:18,023 INFO ipython === bench console session ===
+2026-03-10 12:37:18,025 INFO ipython frappe.get_hooks("test_string")
+2026-03-10 12:37:18,025 INFO ipython frappe.get_hooks("test_dict")
+2026-03-10 12:37:18,026 INFO ipython frappe.get_hooks("test_list")
+2026-03-10 12:37:18,026 INFO ipython === session end ===
+2026-03-10 15:51:12,872 INFO ipython === bench console session ===
+2026-03-10 15:51:12,872 INFO ipython from issue_tracking.search.issue_search import IssueSearch
+2026-03-10 15:51:12,872 INFO ipython fts = IssueSearch("Issue_Index")
+2026-03-10 15:51:12,873 INFO ipython fts.build()
+2026-03-10 15:51:12,873 INFO ipython results = fts.search("API Issue")
+2026-03-10 15:51:12,873 INFO ipython print(results)
+2026-03-10 15:51:12,873 INFO ipython === session end ===
+2026-03-11 15:20:55,686 INFO ipython === bench console session ===
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import now
+2026-03-11 15:20:55,688 INFO ipython now()
+2026-03-11 15:20:55,688 INFO ipython now()
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import getdate
+2026-03-11 15:20:55,688 INFO ipython getdate()
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import today
+2026-03-11 15:20:55,688 INFO ipython today()
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import add_to_date
+2026-03-11 15:20:55,688 INFO ipython from datetime import datetime
+2026-03-11 15:20:55,688 INFO ipython today = now()
+2026-03-11 15:20:55,688 INFO ipython print(today)
+2026-03-11 15:20:55,688 INFO ipython today = now().strftime('%d-%m-%Y')
+2026-03-11 15:20:55,688 INFO ipython today = datetime.now().strftime('%d-%m-%Y')
+2026-03-11 15:20:55,688 INFO ipython print(today)
+2026-03-11 15:20:55,688 INFO ipython after_days = add_to_date(datetime.now(), days=10, as_string=True)
+2026-03-11 15:20:55,688 INFO ipython print(after_days)
+2026-03-11 15:20:55,688 INFO ipython add_to_date(datetime.now(), months=2)
+2026-03-11 15:20:55,688 INFO ipython add_to_date(datetime.now(), months=2, as_string=True)
+2026-03-11 15:20:55,688 INFO ipython add_to_date(None, years=6, as_string=True)
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import date_diff
+2026-03-11 15:20:55,688 INFO ipython date_1 = today()
+2026-03-11 15:20:55,688 INFO ipython from frappe.utils import date_diff, today
+2026-03-11 15:20:55,689 INFO ipython date_1 = today()
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import date_diff, today, add_to_date
+2026-03-11 15:20:55,689 INFO ipython date_1 = today()
+2026-03-11 15:20:55,689 INFO ipython date_2 = add_to_date(date_1, months=2)
+2026-03-11 15:20:55,689 INFO ipython print(date_diff(date_2, date_1))
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import days_diff, today, add_to_date
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import months_diff, today, add_to_date
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import month_diff, today, add_to_date
+2026-03-11 15:20:55,689 INFO ipython date_1 = today()
+2026-03-11 15:20:55,689 INFO ipython date_2 = add_to_date(date_1, years=2)
+2026-03-11 15:20:55,689 INFO ipython print(month_diff(date_2, date_1))
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import pretty_date, now,  add_to_date
+2026-03-11 15:20:55,689 INFO ipython pretty_date(now())
+2026-03-11 15:20:55,689 INFO ipython pretty_date(now())
+2026-03-11 15:20:55,689 INFO ipython pretty_date(now())
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import format_duration
+2026-03-11 15:20:55,689 INFO ipython format_duration(50)
+2026-03-11 15:20:55,689 INFO ipython format_duration(10000)
+2026-03-11 15:20:55,689 INFO ipython format_duration(10000000)
+2026-03-11 15:20:55,689 INFO ipython format_duration(10000000000000)
+2026-03-11 15:20:55,689 INFO ipython format_duration(1000000, hide_days=True)
+2026-03-11 15:20:55,689 INFO ipython format_duration(100000000, hide_days=True)
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import comma_and
+2026-03-11 15:20:55,689 INFO ipython comma_and([1, 2, 3])
+2026-03-11 15:20:55,689 INFO ipython comma_and([apple, ball, cat, dog, elephanant], add_quotes=False)
+2026-03-11 15:20:55,689 INFO ipython comma_and(["apple", "ball", "cat", 2], add_quotes=False)
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import money_in_words
+2026-03-11 15:20:55,689 INFO ipython money_in_words(900)
+2026-03-11 15:20:55,689 INFO ipython money_in_words(900.50)
+2026-03-11 15:20:55,689 INFO ipython money_in_words(900.50, 'USD')
+2026-03-11 15:20:55,689 INFO ipython money_in_words(900.50, 'USD', 'Cents')
+2026-03-11 15:20:55,689 INFO ipython money_in_words(90050, 'USD', 'Cents')
+2026-03-11 15:20:55,689 INFO ipython from frappe.utils import validate_json_string
+2026-03-11 15:20:55,689 INFO ipython validate_json_string('[]')
+2026-03-11 15:20:55,689 INFO ipython validate_json_string('[]')
+2026-03-11 15:20:55,690 INFO ipython validate_json_string('[{}]')
+2026-03-11 15:20:55,690 INFO ipython validate_json_string('{}')
+2026-03-11 15:20:55,690 INFO ipython validate_json_string('validate')
+2026-03-11 15:20:55,690 INFO ipython try:
+    validate_json_string('validate')
+except frappe.ValidationError:
+    print('Not a Valid')
+    
+2026-03-11 15:20:55,690 INFO ipython from frappe.utils import random_string
+2026-03-11 15:20:55,690 INFO ipython random_string(40)
+2026-03-11 15:20:55,690 INFO ipython random_string(40)
+2026-03-11 15:20:55,690 INFO ipython random_string(40)
+2026-03-11 15:20:55,690 INFO ipython random_string(4)
+2026-03-11 15:20:55,690 INFO ipython from frappe.utils import mask_string
+2026-03-11 15:20:55,690 INFO ipython import frappe.utils
+2026-03-11 15:20:55,690 INFO ipython dir(frappe.utils)
+2026-03-11 15:20:55,690 INFO ipython def mask_string(text, visible):
+    return text[:visible] + "*" *(len(text)-visible)
+    
+2026-03-11 15:20:55,690 INFO ipython mask_string("Administrator")
+2026-03-11 15:20:55,690 INFO ipython mask_string("Administrator",4)
+2026-03-11 15:20:55,690 INFO ipython mask_string("Administrator",5)
+2026-03-11 15:20:55,690 INFO ipython from frappe.utils import unique
+2026-03-11 15:20:55,690 INFO ipython unique([1, 2, 3, 4, 1, 2, 3])
+2026-03-11 15:20:55,690 INFO ipython from frappe.utils import get_abbr
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhan Kumar')
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhankumar')
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhan Kumar karthikeyen')
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhan Kumar Karthikeyen')
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhan Kumar Karthikeyen', max_len=3)
+2026-03-11 15:20:55,690 INFO ipython get_abbr('Madhan Kumar Karthikeyen', max_len=4)
+2026-03-11 15:20:55,690 INFO ipython from frappe.utils import validate_url
+2026-03-11 15:20:55,690 INFO ipython validate_url('google')
+2026-03-11 15:20:55,690 INFO ipython validate_url('google.com')
+2026-03-11 15:20:55,690 INFO ipython validate_url('www.google.com')
+2026-03-11 15:20:55,690 INFO ipython validate_url('https://google.com')
+2026-03-11 15:20:55,690 INFO ipython validate_url('https://google.com', throw=True)
+2026-03-11 15:20:55,690 INFO ipython validate_url('www.google.com', throw=True)
+2026-03-11 15:20:55,690 INFO ipython validate_url('www.google.com', throw=False)
+2026-03-11 15:20:55,690 INFO ipython === session end ===
+2026-03-11 16:26:29,199 INFO ipython === bench console session ===
+2026-03-11 16:26:29,200 INFO ipython from issue_tracking.search.issue_search import IssueSearch
+2026-03-11 16:26:29,200 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,200 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,200 INFO ipython search = IssueSearch()
+2026-03-11 16:26:29,200 INFO ipython search.build_index()
+2026-03-11 16:26:29,200 INFO ipython search.search("API")
+2026-03-11 16:26:29,200 INFO ipython search.search("API Issue")
+2026-03-11 16:26:29,200 INFO ipython search.search("API issue")
+2026-03-11 16:26:29,200 INFO ipython search.search("Bankai")
+2026-03-11 16:26:29,200 INFO ipython search.search("Ryoki Tenkai")
+2026-03-11 16:26:29,200 INFO ipython import issue_tracking.api
+2026-03-11 16:26:29,200 INFO ipython import frappe
+2026-03-11 16:26:29,201 INFO ipython frappe.get_attr("issue_tracking.api.search")
+2026-03-11 16:26:29,201 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,201 INFO ipython search = IssueSearch()
+2026-03-11 16:26:29,201 INFO ipython search.build_index()
+2026-03-11 16:26:29,201 INFO ipython frappe.qb.get_query("Issue", fields=["issue_title", {"COUNT": "issue_title"}])
+2026-03-11 16:26:29,201 INFO ipython search.build_index()
+2026-03-11 16:26:29,201 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,201 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,201 INFO ipython s.search("Ryoki")
+2026-03-11 16:26:29,201 INFO ipython s.build_index()
+2026-03-11 16:26:29,201 INFO ipython s.search("Ryoki")
+2026-03-11 16:26:29,201 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,201 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,201 INFO ipython s.build_index()
+2026-03-11 16:26:29,201 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,202 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,202 INFO ipython s.search("Bankai")
+2026-03-11 16:26:29,202 INFO ipython clear
+2026-03-11 16:26:29,202 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,202 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,202 INFO ipython s.search("Bankai")
+2026-03-11 16:26:29,202 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,202 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,202 INFO ipython s.build_index()
+2026-03-11 16:26:29,202 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,202 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,202 INFO ipython s.build_index()
+2026-03-11 16:26:29,202 INFO ipython from issue_tracking.search import IssueSearch
+2026-03-11 16:26:29,202 INFO ipython s = IssueSearch()
+2026-03-11 16:26:29,202 INFO ipython s.build_index()
+2026-03-11 16:26:29,203 INFO ipython === session end ===
